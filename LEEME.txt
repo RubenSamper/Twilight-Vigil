@@ -1,0 +1,80 @@
+﻿TWILIGHT VIGIL · un juego de Rubén Samper · github.com/RubenSamper/Twilight-Vigil
+
+PARA JUGAR
+Haz doble clic en Jugar.bat. Si no tienes Node.js, se abre para un jugador.
+Con Node.js (https://nodejs.org) también funciona el cooperativo.
+
+COOPERATIVO EN LA MISMA RED
+1. Abre Jugar.bat y deja la ventana negra abierta. Si Windows pregunta por el
+   cortafuegos, permite el acceso en redes privadas.
+2. La ventana muestra una dirección "En tu red". Los demás la abren en su navegador.
+3. Tú: Jugar con otros > Abrir sala. Ellos: escriben el código de cuatro letras.
+
+COOPERATIVO POR INTERNET
+1. Abre "Jugar con amigos.bat". La primera vez descarga el programa del enlace
+   (cloudflared, de la página oficial de Cloudflare en GitHub).
+2. Tú juegas en la página que se abre sola (http://localhost:8666).
+   Ahí es donde se guarda vuestra partida.
+3. Manda a tu compañero la dirección que termina en trycloudflare.com.
+   Cambia cada vez. Si no le carga, que espere un par de minutos.
+4. Deja las dos ventanas negras abiertas mientras jugáis.
+
+RETOMAR UNA PARTIDA EN GRUPO
+Jugar con otros > Retomar. Quien entre con el mismo nombre recupera su personaje.
+
+CONTROLES
+Se ven y se cambian en Controles, desde el título o la pausa.
+C: estadísticas y equipo. R: habilidad de tu clase. T: cambiar las cartas de dones.
+
+DÓNDE TOCAR EL CÓDIGO (carpeta site)
+data.js   enemigos, armas, dones, dificultad (hpMul y dmMul), textos
+gen.js    generador de mazmorras y ambientes
+gfx.js    texturas, modelos e iluminación
+audio.js  música y efectos
+game.js   reglas, IA e interfaz
+magia.js  rayos, curación, habilidades, tienda y cambio de cartas
+manos.js  manos, agarre y golpes en primera persona
+trampas.js  fosos, dardos, péndulos, fuego y guillotinas
+paisaje.js  montañas, plantas, niebla y pájaros
+horda.js  modo Horda: mapa abierto, oleadas, almas y jefes
+fases.js  fases de los jefes (en los dos modos)
+guia.js  guía de controles
+efectos.js, fxtex.js  efectos de giros, golpes y muertes (Kenney Particle Pack, CC0)
+grupo.js  dificultad según cuántos sois y vuestro equipo
+caida.js  caer en grupo: aviso, 15 s para levantarte y vuelta en la planta siguiente
+hechizos.js  aspecto de los hechizos: estelas, destellos e impactos
+logros.js  logros: retos, avisos y pantalla del menú
+sounds2.js  segunda tanda de sonidos (pasos, golpes, monstruos, magia, puertas)
+sonido.js  dónde suena cada uno
+net.js    multijugador
+models.js, arms.js, rigs.js, monsters.js, icons.js, sounds.js  modelos, animaciones, iconos y sonidos
+
+La partida se guarda en el navegador.
+
+CRÉDITOS
+Monstruos y sonidos: LibreQuake (licencia BSD-3).
+Decorados, héroes y esqueletos: Kay Lousberg, KayKit (CC0).
+Armas, altar, portal y tienda: Quaternius, Kenney, Daniel74 y HippoDevelopment (CC0 o dominio público).
+Manos: para. Plantas, trampas y ruinas: Quaternius, Kenney, iPoly3D, Fertile Soil y 3TD Studios (CC0).
+Sonidos de magia, acero y ambiente: varios autores de OpenGameArt (CC0), en site/LICENCIAS.txt.
+Iconos: game-icons.net, de Lorc, Delapouite y colaboradores (CC BY 3.0).
+Sonidos de menú: Kenney (CC0). Motor 3D: three.js (MIT). Tipografías: Grenze (OFL).
+Los textos completos están en site/LICENCIAS.txt: no lo borres si compartes el juego.
+
+MODO HORDA
+  Al elegir personaje, en «Modo», pulsa «Horda». En cooperativo lo elige quien abre la sala.
+  Es un mapa grande con río, puentes, montañas, ruinas y trampas. Llegan 20 oleadas.
+  Las almas de los muertos se recogen solas al acabar cada oleada: con ellas subes de nivel y eliges dones.
+  Entre oleadas puedes usar el altar del centro para templar el arma o llenar frascos.
+  Cada cinco oleadas sale un jefe. Los jefes tienen tres fases en los dos modos.
+
+PROGRESO DE TUS AMIGOS (desde la versión 16)
+El enlace de trycloudflare cambia cada vez que abres "Jugar con amigos", y el navegador
+guarda el progreso por dirección, así que antes tus amigos empezaban de cero cada sesión.
+Ahora el servidor guarda el progreso de cada jugador (huesos, reliquias, logros, opciones
+y teclas) en tu ordenador, por nombre, en la carpeta:
+    C:\Users\<tu usuario>\Vigilia Negra\perfiles   (la carpeta conserva el nombre antiguo para no perder el progreso)
+Basta con que cada uno escriba SIEMPRE el mismo nombre al entrar en Multijugador.
+Esa carpeta está fuera de la del juego, así que no se borra al actualizar.
+equipo.js  equipo (anillos, amuleto, armadura, guanteletes y botas) con mejoras pasivas
+mapa.js  mapa grande con la M

@@ -1,0 +1,103 @@
+TWILIGHT VIGIL
+Un juego de Rubén Samper · © 2026 Rubén Samper · https://github.com/RubenSamper/Twilight-Vigil
+El código y el diseño del juego son de su autor. Los recursos de terceros conservan sus licencias, indicadas abajo.
+
+RECURSOS DE TERCEROS
+
+Monstruos (monsters.js) y sonidos (sounds.js) de LibreQuake, https://github.com/lavenderdotpet/LibreQuake
+
+Copyright © 2019-2023
+Contributors to the LibreQuake project.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+  * Neither the name of the LibreQuake project nor the names of its
+    contributors may be used to endorse or promote products derived from
+    this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS
+IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER
+OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+For a list of contributors to the LibreQuake project, see the file
+CREDITS.
+
+For a list of resources used in the LibreQuake project, see the directory
+docs
+
+
+------------------------------------------------------------
+Decorados, armas y esqueletos: Kay Lousberg (KayKit), www.kaylousberg.com. CC0 1.0.
+Iconos: game-icons.net, por Lorc, Delapouite y colaboradores. CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+Sonidos de interfaz: Kenney, www.kenney.nl. CC0 1.0.
+three.js: licencia MIT, Copyright 2010-2023 Three.js Authors.
+Tipografías Grenze y Grenze Gotisch: SIL Open Font License 1.1.
+
+------------------------------------------------------------
+AÑADIDO EN LA VERSIÓN 7 (todo CC0 o dominio público, no exige citar; se cita por cortesía)
+
+Modelos (arms.js), descargados de la copia de OpenGameArt en https://github.com/zuujis-cc0
+  Quaternius: LowPoly Medieval Weapons, Low Poly Medieval Weapons, Low Poly RPG Pack, Fantasy Props MegaKit
+  Kenney: Graveyard Kit
+  Daniel74: Sun Goddess Statue
+  HippoDevelopment: Low Poly Portal
+  Kay Lousberg (KayKit): Adventurers y Skeletons
+
+Sonidos (sounds.js), de la misma copia
+  StarNinjas: 20 Sword Sound Effects
+  rubberduck: 80 CC0 RPG SFX
+  Kenney: 50 RPG sound effects
+  Someoneman: Cure Magic
+  JaggedStone: Magic Spell SFX
+  IgnasD: Ice breaking/shattering
+  artisticdude: Freeze Spell
+  BMacZero: Electricity Sound Effects
+  AntumDeluge: Bones
+  TinyWorlds: Rage Mode
+  Spring Spring: Healing sound effect
+  Julien Matthey, publicado por diligentcircle: Fireball
+
+------------------------------------------------------------
+AÑADIDO EN LA VERSIÓN 9 (todo CC0)
+
+Modelos (arms.js)
+  para: FPS Arms Rigged (manos y antebrazos)
+  Quaternius: Low Poly Nature Pack y Modular Dungeon Pack (plantas, árboles, trampas)
+  Kenney: Nature Kit
+  iPoly3D: Lowpoly Medieval Torture Devices (guillotina, horca, jaula)
+  Keith at Fertile Soil: Modular Temple
+  3TD Studios y hreikin: Fantasy Ruins
+
+Sonidos (sounds.js)
+  zeroisnotnull: cuervo
+  IgnasD: cuervos
+  bonebrah: puerta de piedra
+  StarNinjas: sierra y clics
+  BMacZero: golpes de metal
+  CaveboyTup: lobo
+
+Efectos (fxtex.js)
+  Kenney: Particle Pack (CC0)
+
+------------------------------------------------------------
+AÑADIDO EN LA VERSIÓN 14: sonidos (sounds2.js), todo CC0, de la copia de OpenGameArt en https://github.com/zuujis-cc0
+  Pasos: Fantozzi's Footsteps (qubodup), Different steps on wood, stone, leaves, gravel and mud (TinyWorlds), Footsteps Leather, Cloth, Armor (HaelDB)
+  Golpes: 10 Impact/Shield Blocks (StarNinjas), Punch e Impact (qubodup), Deep Bone Crack/Break (Zane Little Music), Bones rattle (congusbongus), Hit sounds (pauliuw)
+  Magia: Earth Element Magic Spell (qubodup), Fire Crackling (AntumDeluge), Flight or spell sound (pauliuw), Fantasy Magic Spell (Almitory), Monster Spawn / Rune / Summon (DaGameKnower)
+  Monstruos: 80 CC0 creature SFX (rubberduck), 16 Monster Growls (StarNinjas), Monster Sound Effects Pack (Ogrebane), Zombie / Skeleton / Monster Voice Effects (ArcadeParty), Ghost (Ogrebane)
+  Puertas y ambiente: open chest SFX (Oiboo), Creaky Door Hinge Spooky (w.forster), Door Lock Sounds (Cough-E), Horror SFX (TinyWorlds), Loopable Dungeon Ambience (JaggedStone)
